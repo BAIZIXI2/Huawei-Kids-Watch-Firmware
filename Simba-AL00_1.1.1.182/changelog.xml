@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root> 
+  <componet name="Simba-AL00" version="1.1.1.182"/>  
+  <default-language name="zh-cn">2052</default-language>  
+  <language name="zh-cn" code="2052"> 
+    <features> 
+    <feature>【注意事项】</feature>
+    <feature>1.升级过程中，请勿操作手表</feature>
+    <feature>2.升级前请保持设备电池剩余电量大于50%</feature>
+    <feature>【新增】</feature>
+    <feature>1.应用管理支持聊天功能禁用</feature>
+    <feature>2.支持自建群聊功能禁用</feature>
+    <feature>3.更新部分预装应用，惊喜多多</feature>
+    <feature>4.新增相机设置，优化录像拍照</feature>
+    <feature>【优化】</feature>
+    <feature>1.优化表盘体验</feature>
+    <feature>2.优化部分场景下的拍照效果</feature>
+    <feature>3.优化畅连通话稳定性</feature>
+    <feature>4.优化部分场景下续航时间</feature>
+    <feature>5.优化应用市场体验问题</feature>
+    <feature>6.优化语音拍照体验</feature>
+    <feature>7.优化部分场景下的定位体验</feature>
+    <feature>8.优化帐号紧急联系人体验</feature>
+    <feature>9.修复其他场景下的系统问题</feature>
+    <feature>10.合入安全补丁，提升系统安全性</feature>
+    </features> 
+  </language>  
+  <language name="en-us" code="1033"> 
+    <features> 
+      <feature>[Optimizations]</feature>  
+      <feature/>  
+      <feature/>  
+      <feature/>  
+      <feature/>  
+      <feature/>  
+      <feature/> 
+    </features> 
+  </language>  
+  <language name="ja-jp" code="1041"> 
+    <features> 
+      <feature/>  
+      <feature/>  
+      <feature/>  
+      <feature/>  
+      <feature/>  
+      <feature/>  
+      <feature/> 
+    </features> 
+  </language> 
+</root>

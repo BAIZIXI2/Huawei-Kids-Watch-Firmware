@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+    <root>
+    <component>
+    <name>FIRMEWARE</name>
+    <compress>0</compress>
+    </component>
+    <files>
+    <file>
+    <spath>changelog.xml</spath>
+    <dpath>changelog.xml</dpath>
+    <operation>c</operation>
+    <md5>9F367B4F0760DC5A8FA8126C11059F5D</md5>
+    <size>1073</size>
+    </file>
+    <file>
+    <spath>update.zip</spath>
+    <dpath>update.zip</dpath>
+    <operation>c</operation>
+    <md5>C1ACD792C250CD4349753A1B945F4284</md5>
+    <size>67242485</size>
+    </file>
+    </files>
+    </root>

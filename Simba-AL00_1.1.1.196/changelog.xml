@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root> 
+  <componet name="Simba-AL00" version="1.1.1.196"/>  
+  <default-language name="zh-cn">2052</default-language>  
+  <language name="zh-cn" code="2052"> 
+    <features> 
+    <feature>【注意事项】</feature>
+    <feature>1.升级过程中，请勿操作手表</feature>
+    <feature>2.升级前请保持设备电池剩余电量大于50%</feature>
+    <feature>【新增】</feature>
+    <feature>1.应用市场新增微信</feature>
+    <feature>【优化】</feature>
+    <feature>1.优化应用市场用户体验</feature>
+    <feature>2.优化小度、支付宝用户体验</feature>
+    <feature>3.优化部分场景下的续航体验</feature>
+    <feature>4.优化一些已知问题，提升系统稳定性</feature>
+    <feature>5.合入安全补丁，提升系统安全性</feature>
+    </features> 
+  </language>  
+  <language name="en-us" code="1033"> 
+    <features> 
+      <feature>[Optimizations]</feature>  
+      <feature/>  
+      <feature/>  
+      <feature/>  
+      <feature/>  
+      <feature/>  
+      <feature/> 
+    </features> 
+  </language>  
+  <language name="ja-jp" code="1041"> 
+    <features> 
+      <feature/>  
+      <feature/>  
+      <feature/>  
+      <feature/>  
+      <feature/>  
+      <feature/>  
+      <feature/> 
+    </features> 
+  </language> 
+</root>

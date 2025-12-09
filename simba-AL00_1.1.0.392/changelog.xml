@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<root> 
+  <componet name="simba" version="1.1.0.392"/>  
+  <default-language name="zh-cn">2052</default-language>  
+  <language name="zh-cn" code="2052"> 
+    <features>
+    <feature>1.小度语音助手升级至3.0，惊喜多多</feature>
+    <feature>2.支持通过分享名片、远程添加联系人加好友</feature>
+    <feature>3.解决极低概率下视频通话失败的问题</feature>
+    <feature>4.优化弱GPS场景下定位精度</feature>
+    <feature>5.优化SOS场景拍照体验</feature>	
+    <feature>6.优化特殊场景下联系人短号被拒接问题</feature>
+    <feature>7.优化部分场景下续航体验</feature>
+    <feature>8.优化用户体验问题</feature>
+    <feature>9.优化系统稳定性问题</feature>
+    <feature>10.合入安全补丁，提升系统稳定性</feature>
+    </features> 
+  </language> 
+</root>

@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<root> 
+  <componet name="simba" version="1.1.0.349"/>  
+  <default-language name="zh-cn">2052</default-language>  
+  <language name="zh-cn" code="2052"> 
+    <features>
+    <feature>1.解决极低概率下视频通话失败的问题</feature>	
+    <feature>2.优化部分场景下续航体验</feature>
+    <feature>3.优化系统稳定性问题</feature>
+    </features> 
+  </language> 
+</root>

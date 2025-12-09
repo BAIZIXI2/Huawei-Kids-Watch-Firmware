@@ -1,0 +1,18 @@
+{
+    "rules": {
+        "FingerPrint": "HUAWEI/simba/simba:8.1.0/simba-AL00/1.1.0.325:user/release-keys",
+        "DeviceName": "simba",
+        "Firmware": "simba-AL00 1.1.0.325",
+        "deviceId": "114514",
+        "udid": "114514",
+        "Language": "zh-cn",
+        "OS": "Android 8.1.0",
+        "saleInfo": "",
+        "C_Version": "C00",
+        "D_Version": "114514",
+        "PackageType": "full",
+        "ControlFlag": "0",
+        "extra_info": ""
+    },
+    "vendor": "Simba"
+}

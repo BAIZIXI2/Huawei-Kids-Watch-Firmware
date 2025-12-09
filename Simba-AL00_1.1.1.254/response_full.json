@@ -1,0 +1,19 @@
+{
+    "status": "0",
+    "components": [
+        {
+            "name": "Simba-AL00 1.1.1.254",
+            "version": "Simba-AL00 1.1.1.254",
+            "versionID": "591998",
+            "description": "",
+            "ruleAttr": "",
+            "createTime": "2024-08-21T16:00:00+0000",
+            "url": "http://update.hicloud.com:8180/download/data/pub_13/HWHOTA_hota_900_9/e2/v3/0fH43qv8QhuduqC99-TmVQ/",
+            "reserveUrl": "update8.hicloud.com",
+            "autoInstall": "0",
+            "size": "",
+            "componentID": 1,
+            "versionType": "1"
+        }
+    ]
+}

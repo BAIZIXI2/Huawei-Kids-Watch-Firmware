@@ -1,0 +1,17 @@
+{
+    "status": "0",
+    "components": [
+        {
+            "name": "simba-AL00 1.1.0.349",
+            "version": "simba-AL00 1.1.0.349",
+            "versionID": "320439",
+            "description": "",
+            "ruleAttr": "",
+            "createTime": "2024-08-20T16:00:00+0000",
+            "url": "http://update.hicloud.com:8180/download/data/pub_13/HWHOTA_hotaMigrate_900_9/f6/v3/3d3a0c245650470c8da201332fe0fbb9/",
+            "reserveUrl": "update8.hicloud.com",
+            "autoInstall": "0",
+            "versionType": "1"
+        }
+    ]
+}

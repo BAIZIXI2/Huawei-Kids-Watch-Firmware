@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root> 
+  <componet name="Simba-AL00" version="1.1.1.254"/>  
+  <default-language name="zh-cn">2052</default-language>  
+  <language name="zh-cn" code="2052"> 
+    <features> 
+    <feature>亲爱的用户，本次更新新增了喜马拉雅少儿应用，并合入了安全补丁，推荐您进行更新。</feature>
+    <feature>【新增】</feature>
+    <feature>新增喜马拉雅少儿应用</feature>
+    <feature>上课禁用、低电量、超级省电、应用禁用及热保护模式下支持 QQ 消息托管，开启后将在该模式期间无法接收 QQ 消息</feature>
+    <feature>【优化】</feature>
+    <feature>优化聊天功能，营造绿色健康的社交环境</feature>
+    <feature>优化部分场景的系统稳定性</feature>
+    <feature>合入 2021 年 8 月安全补丁，增强设备系统安全</feature>
+    <feature>更新注意事项：</feature>
+    <feature>1. 为了获得更好的使用体验，建议在更新前通过应用市场将“智能关怀”应用更新为最新版本。</feature>
+    <feature>2. 如果您在使用过程中遇到任何问题，请访问花粉论坛或拨打华为客服热线 950800 寻求支持。</feature>
+    </features> 
+  </language>  
+  <language name="en-us" code="1033"> 
+    <features> 
+      <feature>[Optimizations]</feature>  
+      <feature/>  
+      <feature/>  
+      <feature/>  
+      <feature/>  
+      <feature/>  
+      <feature/> 
+    </features> 
+  </language>  
+  <language name="ja-jp" code="1041"> 
+    <features> 
+      <feature/>  
+      <feature/>  
+      <feature/>  
+      <feature/>  
+      <feature/>  
+      <feature/>  
+      <feature/> 
+    </features> 
+  </language> 
+</root>

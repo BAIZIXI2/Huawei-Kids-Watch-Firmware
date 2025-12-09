@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<root> 
+  <componet name="simba" version="1.1.0.325"/>  
+  <default-language name="zh-cn">2052</default-language>  
+  <language name="zh-cn" code="2052"> 
+    <features>	 
+    <feature>1.优化表盘体验</feature>
+    <feature>2.优化足迹记录功能</feature>
+    <feature>3.优化视频通话功能体验</feature>
+    <feature>4.优化聊天功能体验</feature>
+    <feature>5.提升部分场景下续航时间</feature>
+    <feature>6.提升部分场景下定位精度</feature>
+    </features> 
+  </language> 
+</root>

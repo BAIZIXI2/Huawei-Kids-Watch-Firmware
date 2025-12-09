@@ -1,0 +1,19 @@
+{
+    "rules": {
+        "deviceId": "114514",
+        "udid": "114514",
+        "PLMN": "",
+        "DeviceName": "Simba-AL00",
+        "Firmware": "Simba-AL00 1.1.1.254",
+        "Language": "zh-cn",
+        "extra_info_new": "7F9EC3363C7B61E4CDF1FC21C9483FFCC620EA3C8A94CE03CA0B8EE36A1A77F21B43DA219F73E86C84EDF34508E5"
+    },
+    "components": [
+        {
+            "componentID": "1",
+            "PackageName": "com.huawei.wearable.ota",
+            "PackageVersionName": "Simba-AL00 1.1.1.254",
+            "PackageVersionCode": "0"
+        }
+    ]
+}

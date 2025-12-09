@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root> 
+  <componet name="simba" version="1.1.0.606"/>  
+  <default-language name="zh-cn">2052</default-language>  
+  <language name="zh-cn" code="2052"> 
+    <features>
+	<feature>【注意事项】</feature>
+	<feature>1.升级过程中，请勿操作手表</feature>
+	<feature>2.升级前请保持设备电池剩余电量大于50%</feature>
+	<feature>【新增】</feature>
+	<feature>1.更新部分预装应用，惊喜多多</feature>
+	<feature>2.新增春节彩蛋表盘，快去体验吧！</feature>	
+	<feature>【优化】</feature>
+	<feature>1.优化部分场景下功耗续航体验</feature>
+	<feature>2.优化部分场景下定位体验</feature>
+	<feature>3.优化帐号紧急联系人体验</feature>
+	<feature>4.优化家庭群聊消息提醒体验</feature>	
+	<feature>5.解决部分场景下低概率不识卡问题</feature>
+	<feature>6.解决高温情况下低概率不充电问题</feature>
+	<feature>7.优化一些其他已知问题，提升系统稳定性</feature>
+	<feature>8.合入安全补丁，提升系统安全性</feature>
+    </features> 
+  </language> 
+</root>
